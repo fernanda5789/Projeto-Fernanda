@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro do Usuário</title>
+    <link rel="stylesheet" href="global.css" />
+</head>
+<body>
+    <main class="container">
+        <form id="formCadastro" aria-label="Formulário de Cadastro">
+            <header>
+                <!--Adicionando o título da página -->
+                <h1>Cadastre-se</h1>
+                <p>Preencha os campos!</p>
+            </header>
+
+            <div class="input-group">
+                <!-- Criando o label input do Nome Completo -->
+                <label for="idNome" class="form-control required">Nome Completo:</label> 
+                <input type="text" id="idNome" name="idNome" placeholder="Digite seu nome..." aria-required="true" required>
+            </div>
+
+            <div class="input-group">
+                <!-- Criando o label input do Email -->
+                <label for="idEmail" class="form-control required">Email:</label> 
+                <input type="email" id="idEmail" name="idEmail" placeholder="Digite seu email..." aria-required="true" required>
+            </div>
+
+            <div class="input-group">
+                <!-- Criando o label input de Senha -->
+                <label for="id_Senha" class="form-control required">Senha:</label> 
+                <input type="password" id="id_Senha" name="id_Senha" placeholder="Digite uma senha..." aria-required="true" required>
+            </div>
+
+           <div class="input-group">
+            <!-- Criando o label input de confirmação do Senha -->
+                <label for="idConfirmarSenha" class="form-control required">Confirmar Senha:</label> 
+                <input type="password" id="idConfirmarSenha" name="idConfirmarSenha" placeholder="Digite novamente a senha..." aria-required="true" required>
+           </div>
+
+            <!-- Criando o botão de cadastrar -->
+            <button id="btnCadastrar" class="submit-button" type="submit">Cadastrar</button>
+
+            <div class="register-link">
+                <!-- Criando o link para clicar caso o usuário já tem uma conta, para fazer o login -->
+                <p>Já tem conta? <a href="login.html">Faça seu login</a></p>
+            </div>
+
+            <div class="back-link">
+                <a href="blog.html">← Voltar para o Blog</a>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

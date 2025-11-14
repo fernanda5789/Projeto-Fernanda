@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Login</title>
+    <link rel="stylesheet" href="global.css" />
+</head>
+<body>
+    <main class="container"> <!--Adicionando a classe para agrupar elementos em blocos para faciliar a visualização responsiva-->
+        <form id="formLogin" aria-label="Formulário de Login">
+            <header>
+                <!--Adicionando o título da página -->
+                <h1>Faça o seu Login</h1> 
+            </header>
+
+            <div class="input-container">
+                <!-- Criando os label input de Usuário e senha -->
+                <label for="idUsuario" class="form-control required">Usuário</label> 
+                <input type="email" id="idUsuario" name="idUsuario" placeholder="Email" aria-required="true" required>
+            </div>
+
+            <div class="input-container">
+                <label for="idSenha" class="form-control required">Senha</label>
+                <input type="password" id="idSenha" name="idSenha" placeholder="Senha" aria-required="true" required>
+
+                <a href="esqueci-senha.html" aria-label="Redefinir senha">Esqueci minha senha</a> <!-- Criando o link para clicar em caso de esqueci a senha-->
+            </div>
+
+            <!-- Criando o botão de entrar-->
+            <button id="btnEntrar" class="submit-button" type="submit">Entrar</button>
+
+            <div class="register-link">
+                <!-- Criando o link para clicar caso o usuário não esteja cadastrado, para se cadastrar -->
+                <p>Não está cadastrado? <a href="formulario.html">Cadastrar-se</a></p>
+            </div>
+
+            <div class="back-link">
+                 <a href="blog.html">← Voltar para o Blog</a>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

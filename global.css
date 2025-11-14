@@ -1,0 +1,214 @@
+/* ============================
+Tela de Login
+============================ */
+
+
+/* Reset global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #404040;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #256a8a;
+    background-image: url(imagem.png);
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #256a8a;
+    margin-bottom: 10px;
+}
+
+form {
+    background-color: white;
+    padding: 50px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 400px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.submit-button {
+    padding: 10px;
+    align-self: center;
+    width: 160px;
+    border-radius: 30px;
+    background-image: linear-gradient(#256a8a, #3393c1);
+    border: solid 1px #256a8a;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    font-size: 15px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.input-container input {
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 10px 10px;
+    background-color: #f1f1f1;
+    transition: border 0.2s ease, background-color 0.2s ease;
+}
+
+.input-container a {
+    top: 5px;
+    margin: 5px;
+    font-size: 14px;
+    color: #256a8a;
+    text-decoration: none;
+}
+
+.input-container a:hover {
+    text-decoration: underline;
+}
+
+.register-link p {
+    font-size: 16px;
+}
+
+.register-link p a {
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+
+.form-control {
+    padding: 0px 8px;
+}
+
+.register-link {
+    text-align: center;
+}
+
+.input-container input:focus {
+    outline: none; 
+    border: 1px solid #3393c1; 
+    background-color: #eef8fb; 
+}
+
+.form-control.required::after {
+  content: " *";
+  color: red;
+  font-weight: bold;
+}
+
+.back-link {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.back-link a {
+    display: inline-block;
+    background-color: #7aaa89;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.back-link a:hover {
+  background-color: #5d8f70;
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .submit-button {
+        font-size: 14px;
+    }
+
+    .register-link p {
+        font-size: 14px;
+    }
+
+    .register-link p a {
+        font-size: 14px;
+        text-decoration: none;
+    }
+}
+
+/* ============================
+Tela de Formulario
+============================ */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group input {
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background-color: #f1f1f1;
+    transition: border 0.2s ease, background-color 0.2s ease;
+}
+
+.input-group input:focus {
+    outline: none; 
+    border: 1px solid #3393c1; 
+    background-color: #eef8fb; 
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+}
+
+footer a {
+    color: #256a8a;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+header p {
+  text-align: center;
+  color: #256a8a;
+  font-weight: 500;
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+/* ============================
+Tela de Esqueci a senha
+============================ */
+
+.submit-button:hover {
+  opacity: 0.9;
+}
